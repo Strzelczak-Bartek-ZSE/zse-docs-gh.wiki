@@ -10,5 +10,5 @@ javadoc MojaKlasa.java
 
 javadoc *.java Wynik
 
-![](file:///home/k4tf/Obrazy/Zrzuty%20ekranu/Zrzut%20ekranu%20z%202025-03-03%2012-43-58.png)
 
+![Zrzut ekranu z 2025-03-03 12-43-58](https://github.com/user-attachments/assets/44def080-63e0-4a83-9e3e-91a0faa112cc)
